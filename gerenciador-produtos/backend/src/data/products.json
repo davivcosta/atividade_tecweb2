@@ -1,0 +1,11 @@
+[
+  {
+    "id": 1,
+    "name": "Notebook Gamer",
+    "category": "Tecnologia",
+    "price": 3500,
+    "quantity": 10,
+    "description": "Computador Portatil",
+    "createdAt": "2026-06-14T23:38:06.389Z"
+  }
+]
